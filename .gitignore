@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+wandb/
+results/
+outputs/
+checkpoints/
+*.log
+.DS_Store
