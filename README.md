@@ -50,7 +50,7 @@ Task keys map to the training and evaluation datasets used by the scripts:
 
 | Task key | Training dataset | Evaluation suite |
 | --- | --- | --- |
-| `commonsense` | `zwhe99/commonsense_170k` | CommonsenseQA, WinoGrande, ARC-C/E, BoolQ, OpenBookQA, PIQA, SIQA |
+| `commonsense` | `zwhe99/commonsense_170k` | HellaSwag, WinoGrande, ARC-C/E, BoolQ, OpenBookQA, PIQA, SIQA |
 | `math` | MetaMathQA | GSM8K, MATH |
 | `code` | CodeFeedback | HumanEval |
 | `legal` | CaseHOLD | CaseHOLD |
